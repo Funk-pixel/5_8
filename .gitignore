@@ -1,0 +1,5 @@
+orders.sqlite3
+orders.sqlite3-shm
+orders.sqlite3-wal
+__pycache__/
+*.pyc
