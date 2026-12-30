@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ik01",
+    "name": "Рол Дракон",
+    "price": 470,
+    "description": "Вугор, авокадо, рис",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=1000&q=85"
+  },
+  {
+    "id": "ik02",
+    "name": "Локшина з куркою",
+    "price": 290,
+    "description": "Локшина, курка, овочі",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85"
+  },
+  {
+    "id": "ik03",
+    "name": "Суп місо",
+    "price": 210,
+    "description": "Тофу, водорості, місо",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=85"
+  },
+  {
+    "id": "ik04",
+    "name": "Теплий рол",
+    "price": 430,
+    "description": "Рис, лосось, сир",
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1000&q=85"
+  }
+]

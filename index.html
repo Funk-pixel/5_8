@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delivery Food — ПР №5_7</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="container">
+<a href="index.html" class="logo"><img src="img/icon/logo.svg" alt="Delivery Food"></a>
+<input class="address" placeholder="Адреса доставки" aria-label="Адреса доставки">
+<span id="user"></span><button id="auth" aria-label="Вхід"><span class="button-icon" aria-hidden="true">👤</span><span class="button-label">Вхід</span></button><button id="cart" aria-label="Кошик" hidden><span class="button-icon" aria-hidden="true">🛒</span><span class="button-label">Кошик</span> <span id="cartCount">0</span></button><button id="logout" hidden>Вийти</button>
+</header>
+<main class="container">
+<section class="swiper container-promo"><div class="swiper-wrapper">
+<section class="swiper-slide promo pizza"><h1>Онлайн-сервіс доставки їжі додому</h1><p>Страви з улюбленого ресторану привезе кур'єр</p></section>
+<section class="swiper-slide promo kebab"><h1>Шашлики зі знижкою 35%</h1><p>Промокод VIVAT</p></section>
+<section class="swiper-slide promo vegetables"><h1>Знижка 20% на всю їжу</h1><p>Промокод LOVE.JS</p></section>
+<section class="swiper-slide promo sushi"><h1>Сети зі знижкою до 30%</h1><p>Промокод DADADA</p></section>
+</div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="swiper-pagination"></div></section>
+<section class="restaurants"><div class="heading"><h2>Ресторани</h2><input id="search" class="input-search" type="search" placeholder="Пошук страв (Enter)" aria-label="Пошук страв за назвою" aria-describedby="status"></div><div class="cards cards-restaurants"></div></section>
+<section class="menu" hidden><div class="heading"><button id="back">Назад</button><h2 class="restaurant-title"></h2><div class="restaurant-info"></div></div><div class="cards cards-menu"></div></section>
+<p id="status" role="status"></p>
+</main>
+<footer class="container"><img src="img/icon/logo.svg" alt="Логотип"> Ресторанам　 Кур'єрам　 Контакти <img src="img/social/instagram.svg" alt="Instagram"><img src="img/social/fb.svg" alt="Facebook"></footer>
+<dialog id="authDialog"><form id="loginForm"><button type="button" class="close">×</button><h2>Авторизація</h2><label>Логін<input id="login"></label><label>Пароль<input id="password" type="password"></label><button>Війти</button></form></dialog>
+<dialog id="cartDialog" aria-labelledby="cartTitle"><button class="close" aria-label="Закрити кошик">×</button><h2 id="cartTitle">Кошик</h2><div id="cartItems"></div><div class="checkout-contact"><label for="phone">Номер телефону для зв’язку</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+380 XX XXX XX XX" maxlength="25" required><p id="checkoutError" role="alert"></p></div><div class="cart-footer"><p id="total" aria-live="polite"></p><div class="cart-actions"><button id="order">Оформити замовлення</button><button id="clear">Скасувати</button></div></div></dialog>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script><script type="module" src="slider.js"></script><script type="module" src="main.js"></script>
+</body></html>

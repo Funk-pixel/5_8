@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Піца Плюс",
+    "time_of_delivery": 50,
+    "stars": 4.5,
+    "price": 900,
+    "kitchen": "Піца",
+    "products": "pizza-plus.json",
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1000&q=85"
+  },
+  {
+    "name": "Танукі",
+    "time_of_delivery": 60,
+    "stars": 4.3,
+    "price": 1200,
+    "kitchen": "Суші, роли",
+    "products": "tanuki.json",
+    "image": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1000&q=85"
+  },
+  {
+    "name": "FoodBand",
+    "time_of_delivery": 40,
+    "stars": 4.4,
+    "price": 450,
+    "kitchen": "Піца",
+    "products": "food-band.json",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=85"
+  },
+  {
+    "name": "Ікігай",
+    "time_of_delivery": 55,
+    "stars": 4.1,
+    "price": 500,
+    "kitchen": "Азійська кухня",
+    "products": "ikigai.json",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=1000&q=85"
+  },
+  {
+    "name": "Пузата хата",
+    "time_of_delivery": 75,
+    "stars": 4.7,
+    "price": 1000,
+    "kitchen": "Українська кухня",
+    "products": "puzata-hata.json",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85"
+  },
+  {
+    "name": "PizzaBurger",
+    "time_of_delivery": 45,
+    "stars": 4.6,
+    "price": 700,
+    "kitchen": "Піца, бургери",
+    "products": "pizza-burger.json",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=85"
+  }
+]
